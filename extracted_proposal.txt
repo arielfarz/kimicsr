@@ -1,0 +1,243 @@
+RANCANG BANGUN SISTEM INFORMASI INVENTARIS
+BARANG CSR
+(Studi Kasus: PT Budi Indah Inti Perkasa)
+PROPOSAL KERJA PRAKTEK
+Diajukan Sebagai Salah Satu Syarat
+untuk Memperoleh Gelar Sarjana Komputer
+pada Program Studi Sistem Informasi
+oleh:
+NAUFAL KIMI RAMADHAN
+12450312890
+FAKULTAS SAINS DAN TEKNOLOGI
+UNIVERSITAS ISLAM NEGERI SULTAN SYARIF KASIM RIAU
+PEKANBARU
+2026
+1. Latar Belakang
+Perkembangan teknologi informasi telah memberikan dampak yang sig-
+nifikan terhadap berbagai aspek operasional organisasi dan perusahaan. Peman-
+faatan sistem informasi memungkinkan pengelolaan data yang lebih efektif, efisien,
+dan akurat sehingga mampu meningkatkan kualitas pengambilan keputusan serta
+produktivitas organisasi. Implementasi sistem informasi yang terintegrasi juga
+berperan penting dalam mendukung transformasi digital pada berbagai sektor in-
+dustri (Quan dan Liu, 2024; Salini, Arya, dan Rangaswamy, 2023).
+Salah satu bentuk penerapan sistem informasi dalam perusahaan adalah pen-
+gelolaan inventaris barang. Inventaris barang merupakan kegiatan pencatatan, pen-
+gawasan, pengelolaan, dan pelaporan terhadap seluruh aset yang dimiliki maupun
+digunakan oleh perusahaan. Pengelolaan inventaris yang baik sangat diperlukan un-
+tuk memastikan ketersediaan barang, menghindari kehilangan aset, meningkatkan
+efisiensi operasional, serta mendukung pengambilan keputusan yang berbasis data.
+Seiring berkembangnya teknologi digital, sistem inventaris berbasis web menjadi
+solusi yang banyak digunakan karena mampu menyediakan informasi stok secara
+real-time dan meningkatkan akurasi pengelolaan data inventaris (Quan dan Liu,
+2024; Salini dkk., 2023).
+PT Budi Indah Inti Perkasa merupakan perusahaan yang berlokasi di Kabu-
+paten Siak, Provinsi Riau, yang bergerak dalam pelaksanaan berbagai program
+Corporate Social Responsibility(CSR) pada sektor industri minyak dan gas bumi.
+Perusahaan ini dipimpin oleh Muhammad Habibullah dan didukung oleh sekitar
+80 orang pegawai yang terlibat dalam berbagai kegiatan operasional perusahaan.
+Dalam menjalankan aktivitasnya, PT Budi Indah Inti Perkasa melaksanakan pro-
+gram CSR rata-rata sebanyak tiga kali dalam satu tahun. Kegiatan yang dilak-
+sanakan meliputi pembangunan sarana dan prasarana masyarakat, pemberdayaan
+masyarakat, bantuan sosial, serta berbagai kegiatan pendukung lainnya. Un-
+tuk mendukung pelaksanaan program tersebut, perusahaan melakukan pengadaan
+barang, pengelolaan material kegiatan, dan distribusi berbagai kebutuhan opera-
+sional yang digunakan dalam kegiatan CSR.
+ProgramCorporate Social Responsibility(CSR) yang dilaksanakan oleh
+PT Budi Indah Inti Perkasa mencakup berbagai kegiatan yang bertujuan untuk
+meningkatkan kesejahteraan masyarakat di sekitar wilayah operasional perusahaan
+mitra. Kegiatan tersebut antara lain:
+a. Program pembangunan infrastruktur masyarakat seperti pembangunan fasili-
+tas umum dan sarana lingkungan.
+1
+b. Program pendidikan dan pelatihan masyarakat melalui penyediaan perlengka-
+pan pelatihan, bantuan pendidikan, serta kegiatan peningkatan kapasitas sum-
+ber daya manusia.
+c. Program bantuan sosial dan pemberdayaan masyarakat yang melibatkan
+penyaluran berbagai kebutuhan dan perlengkapan kepada masyarakat pener-
+ima manfaat.
+Pelaksanaan berbagai kegiatan tersebut memerlukan dukungan pengelolaan
+barang dan material yang baik agar setiap program dapat berjalan sesuai dengan
+perencanaan yang telah ditetapkan.
+Dalam pelaksanaan berbagai program CSR tersebut, PT Budi Indah Inti
+Perkasa mengelola beragam jenis inventaris barang, seperti alat kerja, alat pelin-
+dung diri (APD), material pembangunan, perlengkapan pelatihan, serta barang ban-
+tuan yang akan disalurkan kepada masyarakat. Banyaknya jenis barang yang di-
+gunakan pada setiap kegiatan mengharuskan perusahaan memiliki sistem pengelo-
+laan inventaris yang baik agar ketersediaan barang dapat dipantau dengan akurat.
+Berdasarkan hasil observasi yang dilakukan, proses pengelolaan inventaris pada PT
+Budi Indah Inti Perkasa masih dilakukan secara manual sehingga menimbulkan
+beberapa kendala, seperti kesulitan dalam memantau jumlah stok barang yang
+tersedia, pencarian data inventaris yang membutuhkan waktu cukup lama, serta
+penyusunan laporan inventaris yang belum dilakukan secara terintegrasi. Kondisi
+tersebut berpotensi menyebabkan terjadinya kesalahan pencatatan, ketidaksesuaian
+data stok barang, dan keterlambatan penyediaan informasi yang dibutuhkan dalam
+pelaksanaan program CSR.
+Beberapa penelitian terdahulu menunjukkan bahwa penerapan sistem infor-
+masi inventaris berbasis web mampu meningkatkan efektivitas dan efisiensi pen-
+gelolaan barang. Penelitian yang dilakukan oleh Angellin dkk. (Angellin, Oetama,
+dan Amri, 2023) menunjukkan bahwa sistem inventaris dan penjualan berbasis web
+dapat membantu proses pencatatan data serta meningkatkan akurasi pengelolaan
+stok barang. Selanjutnya, Kusuma dkk. (Kusuma, Adi, Afrina, dan Jimenez,
+2023) mengembangkan sistem informasi inventaris berbasis web yang mampu
+meningkatkan efisiensi dan efektivitas manajemen inventaris. Selain itu, Yoraeni
+(Yoraeni, 2025) mengembangkan sistem manajemen informasi inventaris berbasis
+web yang mampu menyediakan informasi stok secarareal-timesehingga membantu
+proses pengambilan keputusan dan pelaporan inventaris. Berdasarkan permasala-
+han yang ditemukan pada PT Budi Indah Inti Perkasa serta didukung oleh hasil
+penelitian terdahulu, maka penulis tertarik untuk melaksanakan Kerja Praktik den-
+2
+gan judul“Rancang Bangun Sistem Informasi Inventaris Barang CSR pada PT Budi
+Indah Inti Perkasa”.
+2. Perumusan Masalah
+Berdasarkan permasalahan yang telah diuraikan pada latar belakang, maka
+rumusan masalah dalam kerja praktik ini adalah bagaimana merancang dan mem-
+bangun Sistem Informasi Inventaris Barang berbasis web pada PT Budi Indah Inti
+Perkasa.
+3. Batasan Masalah
+Agar pelaksanaan kerja praktik ini lebih terarah dan fokus pada tujuan yang
+ingin dicapai, maka ruang lingkup permasalahan dibatasi sebagai berikut:
+1. Sistem yang dibangun mencakup pengelolaan data inventaris barang, data
+kategori barang, data barang masuk, data barang keluar, serta pengelolaan
+stok barang pada PT Budi Indah Inti Perkasa.
+2. Sistem yang dibangun dapat digunakan untuk melakukan pencatatan inven-
+taris, pencarian data barang, pemantauan ketersediaan stok, dan pembuatan
+laporan inventaris barang.
+3. Metode pengembangan sistem yang digunakan dalam perancangan sistem
+informasi inventaris barang ini adalah metodeWaterfall.
+4. Sistem informasi inventaris barang yang dibangun berbasis web menggu-
+nakan bahasa pemrograman PHP dan database MySQL.
+5. Perancangan sistem dilakukan menggunakan Unified Modelling Language
+(UML) yang meliputiUse Case Diagram,Activity Diagram, danClass Di-
+agram.
+6. Sistem yang dibangun memiliki tiga jenis pengguna (user), yaitu Admin,
+Petugas Inventaris, dan Pimpinan, dengan hak akses yang berbeda sesuai
+kebutuhan masing-masing pengguna.
+4. Tujuan
+Adapun tujuan dari pelaksanaan Kerja Praktik ini adalah sebagai berikut:
+1. Mempermudah proses pengelolaan data inventaris barang, barang masuk,
+dan barang keluar secara terkomputerisasi.
+2. Membantu perusahaan dalam memantau ketersediaan stok barang secara
+lebih cepat dan akurat.
+3. Mempermudah proses pencarian data inventaris dan pembuatan laporan in-
+ventaris barang.
+4. Meningkatkan efektivitas dan efisiensi pengelolaan inventaris barang guna
+3
+mendukung kegiatan operasional perusahaan.
+5. Manfaat
+Adapun manfaat yang diharapkan dari pelaksanaan Kerja Praktik dan pem-
+bangunan Sistem Informasi Inventaris Barang pada PT Budi Indah Inti Perkasa
+adalah sebagai berikut:
+1. Sebagai salah satu bentuk pelaksanaan Tri Dharma Perguruan Tinggi,
+khususnya pada bidang pendidikan dan penelitian.
+2. Sebagai sarana bagi mahasiswa untuk menerapkan ilmu pengetahuan dan
+keterampilan yang telah diperoleh selama perkuliahan ke dalam dunia kerja
+secara nyata.
+3. Membantu PT Budi Indah Inti Perkasa dalam mengelola data inventaris
+barang secara lebih efektif, efisien, dan terkomputerisasi.
+4. Mempermudah proses pencatatan barang masuk dan barang keluar serta pe-
+mantauan ketersediaan stok barang secara real-time.
+5. Mempercepat proses pencarian data inventaris dan penyusunan laporan in-
+ventaris sehingga informasi yang dihasilkan menjadi lebih akurat dan mu-
+dah diakses.
+6. Mengurangi risiko kesalahan pencatatan dan kehilangan data inventaris
+yang dapat terjadi pada proses pengelolaan secara manual.
+5. Metodologi Kerja Praktek
+a. Alat dan Bahan Kerja Praktik
+1. Perangkat Keras (Hardware)
+No Perangkat Keras
+(Hardware)Keterangan
+1 Laptop Lenovo LOQ Processor Intel® Core™ i5-13420H (2.10
+GHz)
+2. Perangkat Lunak (Software)
+• Platform : Windows 11
+• Bahasa Pemrograman : PHP
+• DBMS : MySQL
+• Web Server : XAMPP versi 3.3.0
+• Code Editor : Visual Studio Code
+• Web Browser : Google Chrome
+4
+• Draw.io : Untuk membuatflowchart, diagram UML, dan ERD
+• Microsoft Word : Untuk penyusunan laporan penelitian
+3. Bahan Penelitian
+Bahan penelitian yang digunakan pada Kerja Praktik ini berupa data inven-
+taris barang pada PT Budi Indah Inti Perkasa yang mencakup data barang,
+data kategori barang, data barang masuk, data barang keluar, serta data stok
+barang yang digunakan sebagai acuan dalam proses analisis, perancangan,
+dan pengujian sistem informasi inventaris barang yang akan dibangun. “‘
+b. Metode Kerja Praktik
+Metode pengembangan sistem yang digunakan dalam pelaksanaan Kerja
+Praktik ini adalah metodeWaterfall. MetodeWaterfallmerupakan model pengem-
+bangan perangkat lunak yang dilakukan secara sistematis dan berurutan, dimana
+setiap tahapan harus diselesaikan terlebih dahulu sebelum melanjutkan ke tahapan
+berikutnya. Pendekatan ini menekankan proses pengembangan yang terstruktur se-
+hingga setiap tahap memiliki keluaran yang menjadi masukan bagi tahap selanjut-
+nya (Pressman dan Maxim, 2020).
+Gambar 1.Metode Waterfall
+MetodeWaterfalldipilih karena sesuai untuk pengembangan sistem infor-
+masi inventaris barang yang memiliki kebutuhan sistem yang relatif jelas dan ter-
+definisi dengan baik. Adapun tahapan-tahapan dalam metodeWaterfallyang digu-
+nakan pada penelitian ini meliputi:
+1.Analisis Kebutuhan (Requirement Analysis)
+Tahap ini dilakukan untuk mengidentifikasi kebutuhan sistem melalui ob-
+servasi, wawancara, dan pengumpulan data yang berkaitan dengan proses
+pengelolaan inventaris barang pada PT Budi Indah Inti Perkasa.
+5
+2.Perancangan Sistem (System Design)
+Pada tahap ini dilakukan perancangan sistem menggunakan Unified Mod-
+elling Language (UML) yang meliputiUse Case Diagram,Activity Di-
+agram, danClass Diagram, serta perancangan basis data dan antarmuka
+pengguna.
+3.Implementasi (Implementation)
+Tahap implementasi dilakukan dengan menerjemahkan hasil perancangan
+ke dalam kode program menggunakan bahasa pemrograman PHP dan
+database MySQL.
+4.Pengujian (Testing)
+Sistem yang telah dibangun kemudian diuji untuk memastikan seluruh
+fungsi berjalan sesuai dengan kebutuhan yang telah ditentukan serta memi-
+nimalkan kemungkinan terjadinya kesalahan pada sistem.
+5.Pemeliharaan (Maintenance)
+Tahap ini dilakukan untuk memperbaiki kesalahan yang ditemukan sete-
+lah sistem digunakan serta melakukan pengembangan apabila diperlukan di
+masa mendatang.
+c. Waktu dan Tempat Pelaksanaan Kerja Praktik
+Adapun waktu dan tempat pelaksanaan Kerja Praktik ini adalah sebagai
+berikut:
+• Tanggal : 01 Juli 2026 – 31 Agustus 2026
+• Waktu Kerja : Senin – Jumat (07.30 – 15.30 WIB)
+• Alamat : Perawang KM 1 Kecamatan Tualang, Kabupaten Siak
+• Tempat : PT Budi Indah Inti Perkasa
+d. Jadwal Kerja Praktik
+Dibawah ini merupakan jadwal pelaksanaan Kerja Praktik yang dilak-
+sanakan dalam kurun waktu 2 (dua) bulan terhitung sejak 01 Juli 2026 sampai den-
+gan 31 Agustus 2026 dengan rincian kegiatan sebagai berikut:
+6
+Tabel 1.Jadwal Kerja Praktik
+No KegiatanWaktu Pelaksanaan (Minggu Ke-)
+I-II III-IV V-VI VII-VIII
+1 Pengenalan dengan lingkungan kerja
+praktik
+2 Identifikasi dan Perumusan Masalah
+3 Pengumpulan Data
+4 Analisis dan Perancangan Sistem
+5 Implementasi Sistem
+6 Dokumentasi dan Penyusunan Laporan
+Kerja Praktik
+e. Daftar Pustaka
+1. Angellin, K., Oetama, R., dan Amri, M. (2023). Web-Based Inven-
+tory and Sales Information System: Indonesian Micro Small Medium
+Enterprise Case Study.Journal of Information System, 8(1), 57–66.
+doi:10.33633/joins.v8i1.7977.
+2. Kusuma, W., Adi, N. H., Afrina, dan Jimenez, J. R. A. (2023). Developed
+a Web-Based Inventory Information System to Improve the Efficiency and
+Effectiveness of Inventory Management.Journal of Computer-Based In-
+structional Media, 1(2), 82–98. doi:10.58712/jcim.v1i2.110.
+3. Pressman, R. S., dan Maxim, B. R. (2020).Software Engineering: A Prac-
+titioner’s Approach(9th ed.). McGraw-Hill Education.
+4. Quan, Y ., dan Liu, Z. (2024). Invagent: A Large Language Model Based
+Multi-Agent System for Inventory Management in Supply Chains.arXiv
+Preprint arXiv:2407.11384.
+5. Salini, K., Arya, P. S., dan Rangaswamy, M. (2023). Queueing-Inventory
+Systems: A Survey.arXiv Preprint arXiv:2308.06518.
+6. Yoraeni, A. (2025). Implementation of a Web-Based Inventory Management
+Information System.Bulletin of Technology and Information, 3(12).
+7
