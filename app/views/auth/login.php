@@ -220,7 +220,7 @@
     </script>
     
     <?php
-    $flash = Helper::getFlash();
+    $flash = Helper::flash();
     if ($flash):
     ?>
     <script>
