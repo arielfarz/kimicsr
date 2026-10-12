@@ -117,53 +117,9 @@ document.addEventListener("DOMContentLoaded", function () {
         }, 5000);
     });
 
-    // Theme toggler logic
-    const themeToggleBtn = document.getElementById("theme-toggle");
-    if (themeToggleBtn) {
-        const themeIcon = themeToggleBtn.querySelector("i");
-        
-        // Function to update toggle button UI
-        function updateToggleIcon(theme) {
-            if (theme === 'dark') {
-                themeIcon.className = "fa-solid fa-sun fs-5";
-                themeToggleBtn.title = "Ubah ke Mode Terang";
-            } else {
-                themeIcon.className = "fa-solid fa-moon fs-5";
-                themeToggleBtn.title = "Ubah ke Mode Gelap";
-            }
-        }
-        
-        // Init UI based on current theme
-        const currentTheme = document.documentElement.getAttribute('data-bs-theme') || 'light';
-        updateToggleIcon(currentTheme);
-        
-        themeToggleBtn.addEventListener("click", function () {
-            const newTheme = document.documentElement.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
-            
-            // Set theme attributes
-            document.documentElement.setAttribute('data-bs-theme', newTheme);
-            localStorage.setItem('theme', newTheme);
-            
-            // Update toggle UI
-            updateToggleIcon(newTheme);
-            
-            // Update Chart.js if exists
-            if (window.stockChart) {
-                const isDark = newTheme === 'dark';
-                const gridColor = isDark ? '#334155' : '#e2e8f0';
-                const textColor = isDark ? '#94a3b8' : '#64748b';
-                const legendColor = isDark ? '#cbd5e1' : '#64748b';
-                
-                window.stockChart.options.scales.y.grid.color = gridColor;
-                window.stockChart.options.scales.y.ticks.color = textColor;
-                window.stockChart.options.scales.x.ticks.color = textColor;
-                if (window.stockChart.options.plugins.legend.labels) {
-                    window.stockChart.options.plugins.legend.labels.color = legendColor;
-                }
-                window.stockChart.update();
-            }
-        });
-    }
+    // In versi-bimbingan: always force light theme
+    localStorage.removeItem('theme');
+    document.documentElement.setAttribute('data-bs-theme', 'light');
 
     // Counter-up Animation for Dashboard KPIs
     const counters = document.querySelectorAll('.counter-value');

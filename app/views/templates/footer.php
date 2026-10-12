@@ -26,7 +26,7 @@
 <script src="https://cdn.datatables.net/1.13.7/js/dataTables.bootstrap5.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-<script src="<?= BASEURL; ?>/js/main.js?v=1.0.4"></script>
+<script src="<?= BASEURL; ?>/js/main.js?v=2.0.0"></script>
 
 <script>
 $(document).ready(function() {
