@@ -412,3 +412,19 @@ body {
         margin-left: 0;
     }
 }
+
+/* Image Thumbnail in Data Tables */
+.item-img-preview {
+    width: 44px !important;
+    height: 44px !important;
+    object-fit: cover !important;
+    border-radius: 4px !important;
+    border: 1px solid var(--border) !important;
+    display: inline-block;
+    transition: transform 0.15s ease;
+}
+
+.item-img-preview:hover {
+    transform: scale(1.1);
+}
+
