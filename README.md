@@ -66,9 +66,22 @@ Anda dapat mencoba ketiga role dengan kredensial berikut:
 
 | No | Username | Password | Role | Hak Akses |
 |----|----------|----------|------|-----------|
-| 1 | `admin` | `admin123` | **Admin** | Akses Penuh (CRUD + Kelola User) |
-| 2 | `petugas` | `petugas123` | **Petugas** | Transaksi Masuk/Keluar + Monitoring Stok |
-| 3 | `pimpinan` | `pimpinan123` | **Pimpinan** | Dasbor Grafik + Cetak & Filter Laporan |
+| 1 | `admin` | `password123` | **Admin** | Akses Penuh (termasuk akses Petugas & Pimpinan, Kelola User, Kategori, Barang) |
+| 2 | `petugas` | `password123` | **Petugas** | Lihat Barang, Transaksi Masuk/Keluar, Monitoring Stok |
+| 3 | `pimpinan` | `password123` | **Pimpinan** | Dasbor, Lihat & Cetak Laporan |
+
+> Jika memakai file `db/db_inventaris_bii.sql` (lihat bagian Impor Database), password ketiga akun adalah `password123`. Segera ganti password sebelum dipakai sungguhan.
+
+---
+
+## Impor Database Manual (Opsional)
+
+Selain installer otomatis, database lengkap beserta data contoh tersedia di `db/db_inventaris_bii.sql`:
+
+1. Jalankan Apache dan MySQL di XAMPP, lalu buka `http://localhost/phpmyadmin`.
+2. Buat database baru bernama `db_inventaris_bii` (collation `utf8mb4_general_ci`).
+3. Pilih database tersebut, buka tab **Impor**, pilih file `db/db_inventaris_bii.sql`, lalu klik **Kirim**.
+4. Di phpMyAdmin, database ini tampil di dalam folder `db` pada panel kiri karena pengelompokan awalan nama.
 
 ---
 
