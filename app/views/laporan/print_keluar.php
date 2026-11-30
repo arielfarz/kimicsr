@@ -50,10 +50,13 @@
 <body>
 
     <!-- Corporate Header -->
-    <div class="header-print text-center">
-        <h3 class="fw-bold m-0" style="font-size: 16pt;">PT BUDI INDAH INTI PERKASA</h3>
-        <p class="m-0" style="font-size: 10pt;">Perawang KM 1, Kec. Tualang, Kab. Siak, Provinsi Riau</p>
-        <p class="m-0" style="font-size: 10pt;">Email: info@budiindah.co.id</p>
+    <div class="header-print d-flex align-items-center justify-content-center position-relative pb-3 mb-4">
+        <img src="<?= BASEURL; ?>/img/logo_icon.png" alt="Logo PT BIIP" style="position: absolute; left: 15px; top: 0; height: 65px; object-fit: contain;">
+        <div class="text-center w-100">
+            <h3 class="fw-bold m-0" style="font-size: 15pt; letter-spacing: 0.5px;">PT BUDI INDAH INTI PERKASA</h3>
+            <p class="m-0 fw-semibold" style="font-size: 9.5pt; color: #333;">General Contractor & Supplier - Program Corporate Social Responsibility (CSR)</p>
+            <p class="m-0" style="font-size: 9pt;">Perawang KM 1, Kec. Tualang, Kab. Siak, Provinsi Riau | Email: info@budiindah.co.id</p>
+        </div>
     </div>
 
     <!-- Document Title -->

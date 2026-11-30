@@ -5,16 +5,14 @@ $active_menu = isset($active_menu) ? $active_menu : '';
 ?>
 
 <div id="sidebar">
-    <div class="sidebar-brand">
-        <div class="logo-group">
-            <div class="logo-box">
-                <i class="fa-solid fa-boxes-stacked"></i>
-            </div>
+    <div class="sidebar-brand py-3 px-3">
+        <a href="<?= BASEURL; ?>/dashboard" class="d-flex align-items-center text-decoration-none">
+            <img src="<?= BASEURL; ?>/img/logo_icon.png" alt="Logo BIIP" style="height: 38px; width: 38px; object-fit: contain; margin-right: 10px;">
             <div class="brand-text">
-                <span class="logo-text-main">PT Budi Indah</span>
-                <span class="logo-text-sub">Inti Perkasa</span>
+                <span class="logo-text-main fw-bold text-dark" style="font-size: 1.05rem; display: block; line-height: 1.2;">PT BIIP</span>
+                <span class="logo-text-sub text-muted" style="font-size: 0.72rem; letter-spacing: 0.5px;">CSR INVENTORY</span>
             </div>
-        </div>
+        </a>
     </div>
     
     <div class="sidebar-menu">

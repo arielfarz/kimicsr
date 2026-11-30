@@ -118,12 +118,9 @@
 
     <div class="login-box">
         <!-- Logo & Judul Sistem -->
-        <div class="login-logo">
-            <div class="icon-box">
-                <i class="fa-solid fa-boxes-stacked"></i>
-            </div>
-            <h3>PT Budi Indah Inti Perkasa</h3>
-            <p>Sistem Informasi Inventaris Sarana & Prasarana CSR</p>
+        <div class="login-logo text-center">
+            <img src="<?= BASEURL; ?>/img/logo_biip.png" alt="Logo PT BIIP" style="max-height: 75px; max-width: 90%; margin-bottom: 12px; object-fit: contain;">
+            <p class="text-muted fw-semibold">Sistem Informasi Inventaris Sarana & Prasarana CSR</p>
         </div>
 
         <!-- Card Form Login -->
