@@ -5,12 +5,14 @@ $active_menu = isset($active_menu) ? $active_menu : '';
 ?>
 
 <div id="sidebar">
-    <div class="sidebar-brand py-3 px-3">
+    <div class="sidebar-brand py-3 px-3 border-bottom border-secondary border-opacity-25">
         <a href="<?= BASEURL; ?>/dashboard" class="d-flex align-items-center text-decoration-none">
-            <img src="<?= BASEURL; ?>/img/logo_icon.png" alt="Logo BIIP" style="height: 38px; width: 38px; object-fit: contain; margin-right: 10px;">
+            <div class="bg-white rounded-circle p-1 d-flex align-items-center justify-content-center shadow-sm" style="width: 42px; height: 42px; min-width: 42px; margin-right: 12px;">
+                <img src="<?= BASEURL; ?>/img/logo_icon.png" alt="Logo BIIP" style="max-height: 100%; max-width: 100%; object-fit: contain;">
+            </div>
             <div class="brand-text">
-                <span class="logo-text-main fw-bold text-dark" style="font-size: 1.05rem; display: block; line-height: 1.2;">PT BIIP</span>
-                <span class="logo-text-sub text-muted" style="font-size: 0.72rem; letter-spacing: 0.5px;">CSR INVENTORY</span>
+                <span class="logo-text-main fw-bold text-white" style="font-size: 1.1rem; display: block; line-height: 1.2; letter-spacing: 0.5px;">PT BIIP</span>
+                <span class="logo-text-sub text-white-50" style="font-size: 0.72rem; letter-spacing: 1px; font-weight: 500;">CSR INVENTORY</span>
             </div>
         </a>
     </div>
